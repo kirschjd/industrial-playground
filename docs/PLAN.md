@@ -18,8 +18,9 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 
 ## Phase 2: Tooling
 
-- [ ] Install a current Python and MuJoCo in a project virtual environment (system Python is 3.9) `[claude]`
-- [ ] Headless run that saves metrics and a video John can open on his phone `[claude]`
+- [x] Python 3.12 and MuJoCo 4.0.0 in `.venv` (made with `uv`, installed via Homebrew). Rebuild: `uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt` `[claude]`
+- [x] Smoke test: headless physics run and offscreen video render work on the Mac Mini `[claude]`
+- [ ] Shared run harness in `sim/` that saves settings, metrics and a video per run `[claude]`
 - [ ] Check `docs/SOURCES.md` MuJoCo notes against the MuJoCo documentation `[claude]`
 - [ ] Decide how John receives videos and reports on his phone `[remote]`
 
