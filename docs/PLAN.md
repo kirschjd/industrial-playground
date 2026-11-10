@@ -38,7 +38,10 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 
 - [x] Retro on 001; workflow changed `[claude]`
 - [ ] Cold-start test: John is running this himself from a separate chat with a smaller model, starting 2026-11-10. Record what went wrong in `docs/WORKFLOW_NOTES.md` and fix the docs `[remote]`
-- [ ] Scenario 002: folded cardboard boxes (John's original example), which stresses the limits of simulation `[claude]`
+- [x] Scenario 002 (conveyor splitter and stacker, John's brief of 2026-11-10): framed `[claude]`
+- [ ] Scenario 002, Gate 1: John answers the key questions in its `scenario.md`, or says "go with assumptions". blocks: scenario 002 stage 2 `[remote]`
+- [ ] Scenario 002: `options.md`, then tests, first look and report `[claude]`
+- [ ] Scenario 003: folded cardboard boxes (John's original example), which stresses the limits of simulation `[claude]`
 
 ## Ongoing
 
