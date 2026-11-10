@@ -37,7 +37,7 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 ## Phase 4: Prove it repeats
 
 - [x] Retro on 001; workflow changed `[claude]`
-- [ ] Cold-start test: a fresh session with no chat history takes a new brief through the pipeline using only the repo `[claude]`
+- [ ] Cold-start test: John is running this himself from a separate chat with a smaller model, starting 2026-11-10. Record what went wrong in `docs/WORKFLOW_NOTES.md` and fix the docs `[remote]`
 - [ ] Scenario 002: folded cardboard boxes (John's original example), which stresses the limits of simulation `[claude]`
 
 ## Ongoing

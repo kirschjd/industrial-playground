@@ -43,6 +43,40 @@ get used. Judge every change to the workflow against them.
    conversation. Everything needed to continue lives in the repo. A fresh session
    with no chat history must be able to pick up any scenario from its files.
 
+## Starting a new scenario from a fresh chat
+
+John will give a few sentences: a situation and a goal. Do this, in order:
+
+1. Read `docs/WORKFLOW.md` and `docs/SOURCES.md` fully. They are short.
+2. Copy `scenarios/_template/` to `scenarios/NNN-short-name/` and save John's words
+   in `brief.md`.
+3. Write `scenario.md` (stage 1), commit, and send John only the key questions.
+4. Carry on through the stages. Do not skip the paper stage (`options.md`).
+5. As soon as one simulated run works, send John the first look (stage 3b) rather
+   than finishing every test first.
+
+Scenario 001 is a complete worked example of every file. Read its files for the
+expected length and tone, and its `sim/` folder for how a simulation is laid out.
+
+## Practical notes
+
+- **Python.** Use `.venv/bin/python` in the repo root (Python 3.12, MuJoCo 4.0.0).
+  If `.venv` is missing: `/opt/homebrew/bin/uv venv --python 3.12 .venv` then
+  `/opt/homebrew/bin/uv pip install --python .venv/bin/python -r requirements.txt`.
+- **Reuse.** `sim/arm.py` has a generic 20 kg cobot arm, inverse kinematics and
+  motion timing. `scenarios/001-depalletize-cartons/sim/cell.py` shows planning, a
+  physics run with pass/fail checks, and video rendering. `tweak.py` there shows the
+  what-if tool every scenario needs. Copy and adapt; move shared pieces into `sim/`.
+- **MuJoCo angles** default to degrees. Put `<compiler angle="radian"/>` in models.
+- **Run the perfect case first.** Before any variation, run with nothing misplaced
+  and explain every error in it. Scenario 001's gripping artefact was found this way.
+- **Gripping** is faked by rigidly attaching the object to the gripper (see
+  `docs/SOURCES.md`). Say so in every result that involves a grip.
+- **Delivering to John.** He usually cannot open GitHub. Paste reports and cards
+  into the chat. Send videos and images as files in the chat; the tool may report
+  "not delivered" even though John receives them, so send anyway and ask him.
+- **Commit and push** after each stage, so work survives the session ending.
+
 ## Rules
 
 - **Every number and claim in a scenario carries an evidence label** from
@@ -51,6 +85,8 @@ get used. Judge every change to the workflow against them.
 - **Write it down before the turn ends.** Anything John decides or corrects in chat
   goes into the scenario's files (or `docs/DECISIONS.md` if it is project-wide) in
   the same turn.
+- **Keep the loop short.** John wants back-and-forth, not one big report at the
+  end. See stage 3b in `docs/WORKFLOW.md`.
 - **Climb the fidelity ladder only as far as needed.** Paper first, then layout and
   kinematics, then physics for the risky step only. Say why each climb is needed.
 - **Always include the boring options.** Every scenario's option list includes
