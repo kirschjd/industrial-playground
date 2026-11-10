@@ -64,7 +64,7 @@ Only for the claims listed in stage 2. Use the lowest rung that settles each cla
 Every run is headless and scripted. Each run saves its settings, its metrics, and a
 short video or still images to `runs/` (not in git). Copy one short video and any
 key images into the scenario's `media/` folder, which is in git, and link them from
-the report. That is how John views them from his phone, through GitHub. `tests.md` records what was run,
+the report. Also send the video and images to John in the chat. `tests.md` records what was run,
 the result, and the caveats, with evidence labels.
 
 Iterate without John here. Stop iterating when a claim is settled either way, or
@@ -82,7 +82,9 @@ Write `report.md`:
 5. **What would change the answer.**
 6. **Suggested next step**, if John wanted to take it further in real life.
 
-Send John the summary and ask for the Gate 2 verdict: was this useful, and what was
+John cannot open GitHub during work hours (weekdays, roughly 7:00 to 15:30), so never
+rely on a link. Paste the whole report into the chat, in a phone-friendly form, and
+attach the media. Then ask for the Gate 2 verdict: was this useful, and what was
 missing or was noise?
 
 ## Stage 5: Retro

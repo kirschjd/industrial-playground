@@ -23,7 +23,7 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 - [x] Shared arm model, inverse kinematics and motion timing in `sim/arm.py` `[claude]`
 - [ ] Pull the run loop, video and results writing out of scenario 001 into `sim/` when scenario 002 needs them `[claude]`
 - [ ] Check `docs/SOURCES.md` MuJoCo notes against the MuJoCo documentation `[claude]`
-- [ ] Confirm that viewing reports and `media/` videos through GitHub on his phone works for John, or pick another route `[remote]`
+- [x] Delivery route: GitHub is not reachable for John at work. Reports are pasted into the chat; video and images sent in the chat display fine (John, 2026-11-10) `[remote]`
 
 ## Phase 3: Scenario 001 tested and reported
 
