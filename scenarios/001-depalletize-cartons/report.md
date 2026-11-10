@@ -21,6 +21,14 @@ used as the first test of the workflow.
 - **Biggest uncertainty:** whether vacuum cups hold real cartons. Simulation cannot
   test this.
 
+## See it
+
+- Video of the nominal run at 6x speed, 45 seconds: [`media/nominal.mp4`](media/nominal.mp4)
+- Top view of the cell: [`media/layout.png`](media/layout.png)
+
+The cartons lined up in the background of the video are ones already taken off the
+conveyor.
+
 ## Options compared
 
 | | Manual + lift-assist | Cobot cell | Industrial robot cell | Layer depalletizer |

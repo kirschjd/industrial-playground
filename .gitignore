@@ -7,3 +7,6 @@ __pycache__/
 scenarios/*/runs/
 *.mp4
 *.gif
+
+# Curated media for reports is kept (a few MB per scenario at most)
+!scenarios/*/media/*

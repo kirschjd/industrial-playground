@@ -62,7 +62,9 @@ Only for the claims listed in stage 2. Use the lowest rung that settles each cla
    and does it survive the variations.
 
 Every run is headless and scripted. Each run saves its settings, its metrics, and a
-short video or still images to `runs/` (not in git). `tests.md` records what was run,
+short video or still images to `runs/` (not in git). Copy one short video and any
+key images into the scenario's `media/` folder, which is in git, and link them from
+the report. That is how John views them from his phone, through GitHub. `tests.md` records what was run,
 the result, and the caveats, with evidence labels.
 
 Iterate without John here. Stop iterating when a claim is settled either way, or
