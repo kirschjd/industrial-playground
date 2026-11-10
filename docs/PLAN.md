@@ -43,8 +43,9 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 - [x] Scenario 002: `options.md` `[claude]`
 - [x] Scenario 002: option D simulated, first look sent 2026-11-10 `[claude]`
 - [x] Scenario 002: option C (ramp-over) built at John's request; variation tests for C and D in `tests.md` `[claude]`
-- [ ] Scenario 002: John's tweaks, then he asks for the report `[remote]`
-- [ ] Scenario 002: `report.md`, Gate 2 verdict, retro. blocks: nothing `[claude]`
+- [x] Scenario 002: `report.md` written and sent 2026-11-10 `[claude]`
+- [ ] Scenario 002, Gate 2: John's usefulness verdict. blocks: scenario 002 retro `[remote]`
+- [ ] Scenario 002: retro in `docs/WORKFLOW_NOTES.md` `[claude]`
 - [ ] Scenario 003: folded cardboard boxes (John's original example), which stresses the limits of simulation `[claude]`
 
 ## Ongoing

@@ -2,11 +2,10 @@
 
 ## Status
 
-- **Stage:** 3b Tweaks open. Both option D (lift and push, `sim/cell.py`) and option
-  C (ramp-over, `sim/ramp.py`) run end to end and pass the variation tests
-  (`tests.md`). First looks sent for both.
-- **Next action:** John sends what-ifs in plain words (run with `sim/tweak.py`, log
-  in `tweaks.md`), or asks for the report. `report.md` is not written yet.
+- **Stage:** 4 Report written and sent to John (`report.md`). Stopped at Gate 2.
+  Tweaks remain open for both machines (`sim/tweak.py`, logged in `tweaks.md`).
+- **Next action:** John gives the usefulness verdict: was it useful, what was
+  missing or noise. Claude records it in `docs/WORKFLOW_NOTES.md` and does the retro.
 - **Waiting on:** John
 - **Last updated:** 2026-11-10
 
@@ -115,3 +114,4 @@ Dated notes of anything John decided or corrected for this scenario.
 - 2026-11-10: John asked why the ramp-over was estimated dearer than lift and push
   when it "seems simpler". Answer recorded in `options.md`. He then asked for the
   ramp-over to be built ("Sure, build it out"). Done the same day.
+- 2026-11-10: John asked for the report.
