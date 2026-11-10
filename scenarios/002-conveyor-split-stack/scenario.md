@@ -2,10 +2,12 @@
 
 ## Status
 
-- **Stage:** 3 Test. Gate 1 passed, `options.md` written.
-- **Next action:** Claude builds the simulation of option D (lift and push) in
-  `sim/`, gets one clean run, and sends John the first look (stage 3b).
-- **Waiting on:** Claude
+- **Stage:** 3b First look sent. Option D (lift and push) runs end to end in
+  `sim/cell.py`; baseline and four quick what-ifs are in `tweaks.md`.
+- **Next action:** John sends what-ifs in plain words, or asks for option C
+  (ramp-over) to be built. Meanwhile Claude runs the full variation tests for D
+  (`tests.md`, not yet written) and then the report.
+- **Waiting on:** John for tweaks; Claude for the variation tests
 - **Last updated:** 2026-11-10
 
 ## Goal
