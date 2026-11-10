@@ -2,10 +2,10 @@
 
 ## Status
 
-- **Stage:** 1 Frame, written. Stopped at Gate 1.
-- **Next action:** John answers the key questions below, or says "go with
-  assumptions". Then Claude writes `options.md` (stage 2, paper only).
-- **Waiting on:** John
+- **Stage:** 3 Test. Gate 1 passed, `options.md` written.
+- **Next action:** Claude builds the simulation of option D (lift and push) in
+  `sim/`, gets one clean run, and sends John the first look (stage 3b).
+- **Waiting on:** Claude
 - **Last updated:** 2026-11-10
 
 ## Goal
@@ -44,7 +44,7 @@ Values chosen to fill gaps in the brief. All `ASSUMED` unless John confirmed the
 | Destination | A marked stop zone on the conveyor, 3 m downstream of the stacking point | `ASSUMED` |
 | Flow | A steady stream of pairs, one pair at a time in the machine. Reference rate 10 pairs per minute, for sizing only | `ASSUMED` |
 | Sensing | Photo-eyes that see a box edge are allowed. No camera | `ASSUMED` |
-| What "the conveyor does it" allows | Any conveyor-type mechanism (diverters, ramps, lifts, pushers, stops). An arm or gantry is compared on paper only | `ASSUMED` |
+| What counts as a solution | Any stacking method. Trade-offs compared in `options.md` | John, 2026-11-10 |
 
 ## Success criteria
 
@@ -104,3 +104,9 @@ Dated notes of anything John decided or corrected for this scenario.
 - 2026-11-10: John started this scenario from a fresh chat. It takes the number 002;
   the folded-cardboard scenario planned as 002 in `docs/PLAN.md` moves to a later
   number.
+- 2026-11-10, Gate 1 answers from John:
+  1. "Any stacking solution is acceptable, but you should compare tradeoffs."
+  2. A stream of pairs.
+  3. The boxes may stop during stacking.
+  4. Made up. Ordinary values are fine.
+  5. The default stack neatness (25 mm, 5 degrees) is fine.
