@@ -66,6 +66,16 @@ used in robotics research. It runs on the Mac Mini's CPU.
   corners) and an unworkable pedestal height. The reach check took seconds and
   corrected both. Geometry checks are cheap and worth running on every scenario.
 
+- *002, conveyors.* Two ways to model one. A roller conveyor is real spinning
+  cylinders: realistic, including the gaps. A belt is a slab that is given the
+  belt's speed but held in place every step, so contacts see a moving surface.
+  Faking a belt with small rollers failed: a rigid box edge butts against each
+  roller at the foot of an incline and stalls, where a real belt would carry it up.
+  Both kinds are driven as hard as needed, so drive torque is never the limit in a run.
+- *002, hard stops versus timing.* A machine that squares the load against stops
+  (gate, rail) came out ten times more accurate in simulation than one that relies
+  on timing. The simulated sensors are perfect, so the real gap is likely wider.
+
 **How to read a MuJoCo result**
 
 - "It failed in simulation with generous settings" is strong evidence the idea is hard.

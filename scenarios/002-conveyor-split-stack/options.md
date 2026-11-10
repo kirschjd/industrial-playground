@@ -20,6 +20,9 @@ knowledge. Use the figures to compare options with each other, not to budget.
   separately driven lanes. B needs them in single file. E needs no split at all.
 - D is simulated first, because its risky step (sliding a box onto another box) is
   exactly what a physics simulator can test. C is the natural second build.
+- Update, same day: both D and C were built and tested. See `tests.md`. One paper
+  detail was wrong: C steers the lower box under the deck at floor level, rather
+  than carrying the upper box sideways at deck level. The timing claim held up.
 
 ## What the assumed rate means
 
@@ -90,6 +93,21 @@ across and lowered. Gentlest handling and the easiest to change over. Its weak p
 is the one simulation cannot test: suction on a taped, possibly dusty box top. A
 cobot arm does the same job at two to three times the cost and is only worth it if
 the cell must do other tasks too. Scenario 001's arm could be reused to check it.
+
+## Why C is estimated dearer than D
+
+Added 2026-11-10 after John asked ("It seems simpler?"). C is simpler in moving
+parts. Its estimate is higher because of conveyor length, and the ranges overlap.
+
+- Both need controls, sensors, guarding and engineering: roughly $15k to $25k, the
+  largest single piece either way (`EST`).
+- D adds two short cylinders with guides and valves, and a gate: roughly $3k to $6k
+  of hardware, in about 0.5 m of line (`EST`).
+- C adds an inclined belt, an upper deck, a steering section and a speed-trim zone,
+  all separately driven: 8 to 10 lane-metres at roughly $2k to $4k a metre (`EST`).
+  The simulation later put the stacker at 5.0 m long (`SIM-K`).
+- If the line has to cover that distance anyway, most of C's extra cost disappears.
+  C also has no cylinders, no air supply and never stops, so it wins on upkeep and rate.
 
 ## Claims worth testing
 

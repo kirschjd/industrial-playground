@@ -2,12 +2,12 @@
 
 ## Status
 
-- **Stage:** 3b First look sent. Option D (lift and push) runs end to end in
-  `sim/cell.py`; baseline and four quick what-ifs are in `tweaks.md`.
-- **Next action:** John sends what-ifs in plain words, or asks for option C
-  (ramp-over) to be built. Meanwhile Claude runs the full variation tests for D
-  (`tests.md`, not yet written) and then the report.
-- **Waiting on:** John for tweaks; Claude for the variation tests
+- **Stage:** 3b Tweaks open. Both option D (lift and push, `sim/cell.py`) and option
+  C (ramp-over, `sim/ramp.py`) run end to end and pass the variation tests
+  (`tests.md`). First looks sent for both.
+- **Next action:** John sends what-ifs in plain words (run with `sim/tweak.py`, log
+  in `tweaks.md`), or asks for the report. `report.md` is not written yet.
+- **Waiting on:** John
 - **Last updated:** 2026-11-10
 
 ## Goal
@@ -112,3 +112,6 @@ Dated notes of anything John decided or corrected for this scenario.
   3. The boxes may stop during stacking.
   4. Made up. Ordinary values are fine.
   5. The default stack neatness (25 mm, 5 degrees) is fine.
+- 2026-11-10: John asked why the ramp-over was estimated dearer than lift and push
+  when it "seems simpler". Answer recorded in `options.md`. He then asked for the
+  ramp-over to be built ("Sure, build it out"). Done the same day.
