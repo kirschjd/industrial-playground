@@ -29,12 +29,14 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 
 - [x] Stage 3 tests for the claims listed in `options.md` `[claude]`
 - [x] `report.md` `[claude]`
-- [ ] Gate 2: John's usefulness verdict on `scenarios/001-depalletize-cartons/report.md` `[remote]` blocks: retro and workflow fixes
+- [x] Gate 2: John's verdict: useful, but the loop is too long and he wants back-and-forth (see `docs/WORKFLOW_NOTES.md`) `[remote]`
+- [x] Tweak loop: stage 3b in `docs/WORKFLOW.md`, `tweak.py` for scenario 001 `[claude]`
+- [ ] John tries the tweak loop on scenario 001 and says whether it is the kind of control he wanted `[remote]`
 - [ ] Replace the `EST` arm figures in `sim/arm.py` with datasheet values (`SPEC`) and start `catalog/` `[claude]`
 
 ## Phase 4: Prove it repeats
 
-- [ ] Retro on 001; fix the workflow and template `[claude]`
+- [x] Retro on 001; workflow changed `[claude]`
 - [ ] Cold-start test: a fresh session with no chat history takes a new brief through the pipeline using only the repo `[claude]`
 - [ ] Scenario 002: folded cardboard boxes (John's original example), which stresses the limits of simulation `[claude]`
 

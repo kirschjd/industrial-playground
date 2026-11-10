@@ -14,8 +14,8 @@ from sim.arm import ARM, NQ, R_DOWN, arm_xml, actuator_xml, ik, home_seeds, time
 CX, CY, CZ = 0.30, 0.40, 0.25            # carton size
 PAL = (1.016, 1.219, 0.15)               # pallet depth (x), width (y), height
 GAP = 0.002                              # gap between neighbouring cartons
-LAYERS, NXY = 5, 3
-N = LAYERS * NXY * NXY
+LAYERS, NX, NY = 5, 3, 3
+N = LAYERS * NX * NY
 BELT_Z = 0.75
 PLACE_XY = np.array([0.0, -1.05])        # where cartons are set down, relative to robot base
 DT = 0.002
@@ -23,14 +23,35 @@ DWELL = 0.3                              # vacuum on / off time, s (EST)
 PARK = lambda i: np.array([-6.0 - 0.6 * (i % 9), 4.0 + 0.6 * (i // 9), CZ / 2])
 
 
+def configure(carton=None, layers=None, belt_z=None, place_xy=None, pad=None, speed=None, dwell=None):
+    """Change the cell's fixed dimensions. Call before planning. Sizes in metres."""
+    global CX, CY, CZ, LAYERS, NX, NY, N, BELT_Z, PLACE_XY, DWELL
+    if carton is not None:
+        CX, CY, CZ = carton
+        NX = max(1, int(PAL[0] // (CX + GAP))); NY = max(1, int(PAL[1] // (CY + GAP)))
+    if layers is not None:
+        LAYERS = int(layers)
+    N = LAYERS * NX * NY
+    if belt_z is not None:
+        BELT_Z = belt_z
+    if place_xy is not None:
+        PLACE_XY = np.array(place_xy, dtype=float)
+    if pad is not None:
+        ARM["pad_half"] = (pad[0] / 2, pad[1] / 2)
+    if speed is not None:
+        ARM["vmax"] = ARM["vmax"] * speed; ARM["amax"] = ARM["amax"] * speed
+    if dwell is not None:
+        DWELL = dwell
+
+
 def nominal(d):
     """Nominal carton centres. d = distance from robot base axis to near pallet edge."""
     out = []
     x0 = d + PAL[0] / 2
     for k in range(LAYERS):
-        for ix in range(NXY):
-            for iy in range(NXY):
-                out.append([x0 + (ix - 1) * (CX + GAP), (iy - 1) * (CY + GAP),
+        for ix in range(NX):
+            for iy in range(NY):
+                out.append([x0 + (ix - (NX - 1) / 2) * (CX + GAP), (iy - (NY - 1) / 2) * (CY + GAP),
                             PAL[2] + CZ / 2 + k * CZ, k])
     return np.array(out)
 
@@ -63,7 +84,7 @@ def build(d, h, mass=8.0, mu=0.4, mu_pad=0.8, poses=None):
     <geom name="floor" type="plane" size="12 12 .1" material="g"/>
     <geom name="pedestal" type="cylinder" fromto="0 0 0 0 0 {h}" size="0.15" rgba=".35 .35 .38 1"/>
     <geom name="pallet" type="box" pos="{d + PAL[0]/2} 0 {PAL[2]/2}" size="{PAL[0]/2} {PAL[1]/2} {PAL[2]/2}" rgba=".55 .42 .25 1"/>
-    <geom name="conveyor" type="box" pos="0.2 {PLACE_XY[1]} {BELT_Z/2}" size="1.2 0.3 {BELT_Z/2}" rgba=".25 .3 .35 1"/>
+    <geom name="conveyor" type="box" pos="{PLACE_XY[0] + 0.2} {PLACE_XY[1]} {BELT_Z/2}" size="1.2 0.3 {BELT_Z/2}" rgba=".25 .3 .35 1"/>
     {arm_xml((0, 0, h), mu_pad)}
     {cartons}
   </worldbody>

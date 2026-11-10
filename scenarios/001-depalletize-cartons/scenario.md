@@ -2,9 +2,9 @@
 
 ## Status
 
-- **Stage:** 4 Report written, at Gate 2
-- **Next action:** John reads the summary in `report.md` and says whether it was
-  useful, and what was missing or noise. Then Claude writes the retro (stage 5).
+- **Stage:** 3b Tweaks open. Report delivered and judged useful by John.
+- **Next action:** John sends what-ifs in plain words; Claude runs them with
+  `sim/tweak.py` and logs them in `tweaks.md`.
 - **Waiting on:** John
 - **Last updated:** 2026-11-10
 

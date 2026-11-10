@@ -13,6 +13,7 @@ John's involvement is two short check-ins (gates), both answerable from a phone.
 | 1. Frame | Claude | `scenario.md` | **Gate 1**: John answers the key questions or says "go with assumptions" |
 | 2. Options | Claude | `options.md` | |
 | 3. Test | Claude | `runs/`, `tests.md` | |
+| 3b. First look and tweaks | Both | `tweaks.md` | Open-ended back-and-forth. John ends it by asking for the report |
 | 4. Report | Claude | `report.md` | **Gate 2**: John reads the summary and gives a usefulness verdict |
 | 5. Retro | Claude | lines in `docs/WORKFLOW_NOTES.md` | |
 
@@ -69,6 +70,31 @@ the result, and the caveats, with evidence labels.
 
 Iterate without John here. Stop iterating when a claim is settled either way, or
 after three attempts at the same claim without progress; then report what blocked it.
+
+## Stage 3b: First look and tweaks
+
+Added 2026-11-10 after John found the loop too long: he approved a spec, waited
+through the build, and received a large report with no chance to steer.
+
+As soon as one run of the scenario works end to end, before the variation tests:
+
+1. **Send a first look.** The video, five or so headline numbers, and the list of
+   knobs John can turn, in plain words. Keep it to one phone screen. Do not wait for
+   the full test set.
+2. **Take tweaks in plain language.** "What if the cartons were 16 kg?", "move the
+   robot back", "put the conveyor on the other side". Each tweak comes back as a
+   short card: pass or fail, the numbers that changed against the baseline, a video
+   if it helps, and one line on how far to trust it. Aim for minutes, not a session.
+3. **Build for this.** Every scenario's simulation must expose its main dimensions
+   and settings as knobs, with a `tweak.py` like scenario 001's, so a tweak is a
+   command and not a rewrite. If John asks for something that is not a knob yet, say
+   so, add it, and say how long it took.
+4. **Log every tweak** in the scenario's `tweaks.md`: what John asked, the card, and
+   anything learned. This keeps the back-and-forth out of chat history.
+5. **Run the heavy tests in parallel.** The variation tests and the report do not
+   wait for the tweaking to finish, but the report is only sent when John asks for
+   it or the tweaking goes quiet. A tweak John likes can become the new baseline;
+   record that in `scenario.md`.
 
 ## Stage 4: Report
 
