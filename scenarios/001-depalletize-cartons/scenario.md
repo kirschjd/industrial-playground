@@ -2,10 +2,10 @@
 
 ## Status
 
-- **Stage:** 2 Options written; stage 3 Test is next
-- **Next action:** Claude sets up tooling (Phase 2 in `docs/PLAN.md`), then tests
-  the five claims listed at the end of `options.md`.
-- **Waiting on:** Claude. John's reaction to `options.md` is welcome but not blocking.
+- **Stage:** 4 Report written, at Gate 2
+- **Next action:** John reads the summary in `report.md` and says whether it was
+  useful, and what was missing or noise. Then Claude writes the retro (stage 5).
+- **Waiting on:** John
 - **Last updated:** 2026-11-10
 
 ## Goal
@@ -54,6 +54,9 @@ Reported as a summary statistic, not pass/fail: achieved rate in cartons per min
 - Carton weight from 4 kg to 12 kg.
 - Friction between cartons, and between carton and gripper, across a low-to-high range.
 - One carton missing from a layer.
+
+Note added at stage 3: cartons in a tight stack cannot move independently, so shift
+and rotation were applied to whole layers. See `tests.md`.
 
 ## Out of scope
 

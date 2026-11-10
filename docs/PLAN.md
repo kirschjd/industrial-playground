@@ -14,21 +14,23 @@ Exercises stages 0 to 2 with no tooling, to find out early whether the output is
 - [x] Frame scenario 001 `[claude]`
 - [x] Gate 1: John answered the key questions (recorded in the scenario's decisions log) `[remote]`
 - [x] Write `options.md` for 001 `[claude]`
-- [ ] John's reaction to `options.md`: useful, or noise? `[remote]`
+- [x] John's reaction to `options.md`: useful (see `docs/WORKFLOW_NOTES.md`) `[remote]`
 
 ## Phase 2: Tooling
 
 - [x] Python 3.12 and MuJoCo 4.0.0 in `.venv` (made with `uv`, installed via Homebrew). Rebuild: `uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt` `[claude]`
 - [x] Smoke test: headless physics run and offscreen video render work on the Mac Mini `[claude]`
-- [ ] Shared run harness in `sim/` that saves settings, metrics and a video per run `[claude]`
+- [x] Shared arm model, inverse kinematics and motion timing in `sim/arm.py` `[claude]`
+- [ ] Pull the run loop, video and results writing out of scenario 001 into `sim/` when scenario 002 needs them `[claude]`
 - [ ] Check `docs/SOURCES.md` MuJoCo notes against the MuJoCo documentation `[claude]`
 - [ ] Decide how John receives videos and reports on his phone `[remote]`
 
 ## Phase 3: Scenario 001 tested and reported
 
-- [ ] Stage 3 tests for the claims listed in `options.md` `[claude]`
-- [ ] `report.md` `[claude]`
-- [ ] Gate 2: John's usefulness verdict `[remote]`
+- [x] Stage 3 tests for the claims listed in `options.md` `[claude]`
+- [x] `report.md` `[claude]`
+- [ ] Gate 2: John's usefulness verdict on `scenarios/001-depalletize-cartons/report.md` `[remote]` blocks: retro and workflow fixes
+- [ ] Replace the `EST` arm figures in `sim/arm.py` with datasheet values (`SPEC`) and start `catalog/` `[claude]`
 
 ## Phase 4: Prove it repeats
 

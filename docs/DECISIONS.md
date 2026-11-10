@@ -19,3 +19,8 @@ Newest last. Each entry: what, why, who decided.
   folded-cardboard scenario comes second. (Claude proposed, John agreed)
 - **Evidence labels** `SPEC`, `SIM-K`, `SIM-P`, `EST`, `ASSUMED` on every figure.
   (Claude, in response to John's requirement to know his sources)
+- **Generic arm, not a vendor model.** Scenario 001 uses a hand-built 20 kg, 1.75 m
+  class arm with `EST` figures. Good enough for a made-up scenario; to be replaced
+  with datasheet values when the catalog starts. (Claude)
+- **Suction is faked by rigid attach**, after adhesion-only gripping produced a
+  sliding artefact. See `docs/SOURCES.md`. (Claude)

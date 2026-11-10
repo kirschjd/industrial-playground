@@ -52,6 +52,20 @@ used in robotics research. It runs on the Mac Mini's CPU.
 - **Reliability over time.** It will not show wear, jams that happen once in a
   thousand cycles, or maintenance needs.
 
+**Lessons from scenarios**
+
+- *001, gripping.* Holding a carton with MuJoCo's adhesion force alone let it slide
+  about 20 mm across the gripper on every transfer, although friction should have
+  held it easily. Solver and friction settings made no difference. Suction is now
+  faked by rigidly attaching the carton at pick time. Consequence: a simulated grip
+  never slips or drops, so nothing about grip security can be read from a run.
+- *001, checking for artefacts.* The sliding showed up as a 21 mm placement error
+  in a run with nothing misplaced. Always run the perfect, zero-variation case first
+  and explain any error in it before trusting the varied runs.
+- *001, paper versus simulation.* The paper stage picked the wrong risk (far bottom
+  corners) and an unworkable pedestal height. The reach check took seconds and
+  corrected both. Geometry checks are cheap and worth running on every scenario.
+
 **How to read a MuJoCo result**
 
 - "It failed in simulation with generous settings" is strong evidence the idea is hard.
