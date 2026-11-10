@@ -12,8 +12,9 @@ test piece. See the three tests in `CLAUDE.md`.
 Exercises stages 0 to 2 with no tooling, to find out early whether the output is useful.
 
 - [x] Frame scenario 001 `[claude]`
-- [ ] Gate 1: John answers the key questions in `scenarios/001-depalletize-cartons/scenario.md`, or says "go with assumptions" `[remote]` blocks: options for 001
-- [ ] Write `options.md` for 001 `[claude]`
+- [x] Gate 1: John answered the key questions (recorded in the scenario's decisions log) `[remote]`
+- [x] Write `options.md` for 001 `[claude]`
+- [ ] John's reaction to `options.md`: useful, or noise? `[remote]`
 
 ## Phase 2: Tooling
 

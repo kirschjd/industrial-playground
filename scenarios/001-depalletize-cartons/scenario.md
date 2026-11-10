@@ -2,10 +2,10 @@
 
 ## Status
 
-- **Stage:** 1 Frame, at Gate 1
-- **Next action:** John answers the key questions below or says "go with
-  assumptions". Then Claude writes `options.md` (stage 2).
-- **Waiting on:** John
+- **Stage:** 2 Options written; stage 3 Test is next
+- **Next action:** Claude sets up tooling (Phase 2 in `docs/PLAN.md`), then tests
+  the five claims listed at the end of `options.md`.
+- **Waiting on:** Claude. John's reaction to `options.md` is welcome but not blocking.
 - **Last updated:** 2026-11-10
 
 ## Goal
@@ -36,7 +36,7 @@ at a time, upright and undamaged, with no person lifting.
 | Slip sheets between layers | None | `ASSUMED` |
 | Stack pattern | Known in advance, so no camera is needed to find cartons | `ASSUMED` |
 | Carton placement accuracy | Each carton within 10 mm of its nominal position | `ASSUMED` |
-| Target rate | 6 cartons per minute (one pallet in 7.5 minutes) | `ASSUMED` |
+| Reference rate | 6 cartons per minute (one pallet in 7.5 minutes). Used for sizing only, not a pass/fail target | `ASSUMED` |
 | Conveyor | Already exists, belt top 750 mm high, beside the pallet | `ASSUMED` |
 | Pallet swap | Done by a person with a pallet jack | `ASSUMED` |
 
@@ -45,7 +45,8 @@ at a time, upright and undamaged, with no person lifting.
 - 45 of 45 cartons end up on the conveyor.
 - Each lands upright, within 50 mm of the target spot.
 - No carton is dropped, and no other carton is knocked off the stack.
-- Average rate is at least the target rate.
+
+Reported as a summary statistic, not pass/fail: achieved rate in cartons per minute.
 
 ## Variations
 
@@ -74,5 +75,11 @@ at a time, upright and undamaged, with no person lifting.
 
 ## Decisions log
 
+- 2026-11-10, Gate 1 answers from John:
+  1. The scenario is made up. Ordinary values are fine.
+  2. A known stack pattern is fine. He is "a little interested in the difference" a
+     camera makes, so cover it as a side comparison, not a second build.
+  3. Rate is not a requirement. Report it as a summary statistic.
+  4. No budget or floor-space ceiling.
 - 2026-11-10: Scenario chosen as the workflow's first test. John is more interested
   in the workflow than in this scenario's particular answer.
